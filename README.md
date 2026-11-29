@@ -61,3 +61,11 @@ The front-end (`source/` except `source/snes9x/`) is free software under the [GN
 ---
 
 *This project was made with AI assistance. For more information, see [my AI usage statement](https://github.com/cmyksoda/cmyksoda/blob/main/AI_USAGE.md).*
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
